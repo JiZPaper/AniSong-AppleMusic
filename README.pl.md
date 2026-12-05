@@ -9,14 +9,14 @@ To dane, z których korzysta sekcja „Piosenki przewodnie” w aplikacji [Paper
 ## W skrócie
 
 <!-- stats -->
-Stan na wersję `20261205-55c9640e702e`:
+Stan na wersję `20261206-4f7311aa1181`:
 
 | | |
 |---|---|
-| Utwory | 38 444 |
-| Znalezione w Apple Music | 27 134 |
-| Potwierdzono brak w Apple Music | 11 310 |
-| Anime | 9 977 |
+| Utwory | 38 450 |
+| Znalezione w Apple Music | 27 138 |
+| Potwierdzono brak w Apple Music | 11 312 |
+| Anime | 9 978 |
 <!-- /stats -->
 
 ## Plik

@@ -9,14 +9,14 @@ This is the dataset behind the theme song section of the [PaperVN](https://paper
 ## At a Glance
 
 <!-- stats -->
-As of version `20261205-55c9640e702e`:
+As of version `20261206-4f7311aa1181`:
 
 | | |
 |---|---|
-| Songs | 38,444 |
-| Found on Apple Music | 27,134 |
-| Confirmed not on Apple Music | 11,310 |
-| Anime | 9,977 |
+| Songs | 38,450 |
+| Found on Apple Music | 27,138 |
+| Confirmed not on Apple Music | 11,312 |
+| Anime | 9,978 |
 <!-- /stats -->
 
 ## File
