@@ -1,4 +1,4 @@
-{"version":"20261209-3461a50169d8","format":1,"songs":{
+{"version":"20261210-48e36d80b98f","format":1,"songs":{
 "-50355":[6776191970,1518762680,"Go Girls","ORKAS","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/c5/ac/95c5ac5b-5653-934d-4fe2-76ab500eb799/a73f561b-f5cb-4f69-b04f-bc00013dbd94.jpg/600x600bb.jpg"],
 "-50346":[6819292410,334391255,"I'm in you","影山ヒロノブ","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/84/7f/0d847fcb-1733-21b9-0682-b114698a3956/4562409330738.png/600x600bb.jpg"],
 "-50345":[1840861007,1326700688,"Noisllietar","yuiko","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/07/50/f0075096-c711-04e6-f6e5-a30514134152/198704738203_Cover.jpg/600x600bb.jpg"],
@@ -38450,7 +38450,10 @@
 "87068":[1745667293,1535323458,"七爷道","裁缝铺","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/8d/f2/8c8df23f-1236-5c4f-da56-d4f173b606b5/cover.jpg/600x600bb.jpg"],
 "87069":[6843442510,6843442404,"赴尘 (《火旺》动画片尾曲)","Arashian","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/cc/02/05cc0250-ba93-520e-5e21-75bcb1b6e459/4896043862998.jpg/600x600bb.jpg"],
 "87091":[6815537162,1208888794,"Nightfall (feat. Maika Loubté)","KOHTA YAMAMOTO","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/a8/cb/91a8cbfe-7390-3867-b87b-6f4892f2b57d/28940.jpg/600x600bb.jpg"],
-"87093":[6833369314,1326067929,"ぴ","ナナヲアカリ","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/1f/46/011f46c1-cccc-b140-08f0-3d5ef477b8e9/4547366867084.jpg/600x600bb.jpg"]
+"87093":[6833369314,1326067929,"ぴ","ナナヲアカリ","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/1f/46/011f46c1-cccc-b140-08f0-3d5ef477b8e9/4547366867084.jpg/600x600bb.jpg"],
+"87097":[6808575335,1529999013,"キライのちスキ!","ano","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/6c/bc/cf6cbcd3-358c-54e7-0b5d-61b86c2e9ca3/4275929.jpg/600x600bb.jpg"],
+"87098":[6810979177,1770526190,"秘密のパノラマ","PURPLE BUBBLE","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/c3/d8/44c3d82f-bce1-3cb1-c65d-586e7dd503f7/TFDS-01397.jpg/600x600bb.jpg"],
+"87099":0
 },"inserts":{
 "1":[-20270,-20271,-20272,-20273,-20274,-20275,-20276,-20277,-20278,-20279,-20280,-20281,-20282,-34110,-43001,-43002,-46884],
 "5":[-997,-998,-999,-1000,-22304,-44721],
@@ -50561,7 +50564,7 @@
 "63130":[85329,85330],
 "63140":[86723,86724,86725],
 "63150":[85566,85567],
-"63157":[86514,86718,86719],
+"63157":[86514,86718,86719,87097,87098,87099],
 "63181":[86545,86716,86717],
 "63193":[86764],
 "63219":[86443],
