@@ -9,7 +9,7 @@ To dane, z których korzysta sekcja „Piosenki przewodnie” w aplikacji [Paper
 ## W skrócie
 
 <!-- stats -->
-Stan na wersję `20261213-1aaf3e4f1e8f`:
+Stan na wersję `20261214-9b55f048d63f`:
 
 | | |
 |---|---|
