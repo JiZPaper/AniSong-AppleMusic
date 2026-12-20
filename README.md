@@ -4,7 +4,7 @@
 
 A mapping from anime theme songs — openings, endings and insert songs — to songs on Apple Music. Every match was checked against the original recording: covers and live versions are never used, and when Apple Music only has a different edit or performance, the match is labeled as such.
 
-This is the dataset behind the theme song section of the [PaperVN](https://papervn.jizpaper.com) app. It is updated every day and released into the public domain under [CC0 1.0](LICENSE).
+This is the dataset behind the theme song section of the [PaperVN](https://papervn.jizpaper.com) app. It is updated every day and released as free content under a [custom license](LICENSE) combining [CC0 1.0](LICENSE-CC0) with the [MITNC-1.0](LICENSE-MITNC) NO CLAUDE exclusion.
 
 ## At a Glance
 
@@ -91,6 +91,6 @@ If a song is matched to the wrong recording or is missing, please [open an issue
 
 ## License
 
-The mapping is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). You can copy, modify and use it for any purpose without asking permission; attribution is appreciated but not required.
+The mapping is governed by a [custom license](LICENSE) that preserves the free-content permissions of [CC0 1.0 Universal](LICENSE-CC0) for everyone except Excluded Parties (Anthropic, PBC and its affiliates) under [MITNC-1.0](LICENSE-MITNC). Non-excluded users can copy, modify and use it for any purpose without asking permission; attribution is appreciated but not required, provided the NO CLAUDE exclusion is preserved.
 
 Song titles, artist names and artwork belong to their respective rights holders, and artwork URLs point to Apple's servers. Apple Music is a trademark of Apple Inc. MyAnimeList and AnisongDB are the property of their respective owners. This project is not affiliated with or endorsed by any of them.
