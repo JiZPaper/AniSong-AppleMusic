@@ -1,4 +1,4 @@
-{"version":"20261221-cc678916f4bc","format":1,"songs":{
+{"version":"20261222-c261600a0da6","format":1,"songs":{
 "-50355":[6776191970,1518762680,"Go Girls","ORKAS","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/c5/ac/95c5ac5b-5653-934d-4fe2-76ab500eb799/a73f561b-f5cb-4f69-b04f-bc00013dbd94.jpg/600x600bb.jpg"],
 "-50346":[6819292410,334391255,"I'm in you","影山ヒロノブ","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/84/7f/0d847fcb-1733-21b9-0682-b114698a3956/4562409330738.png/600x600bb.jpg"],
 "-50345":[1840861007,1326700688,"Noisllietar","yuiko","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/07/50/f0075096-c711-04e6-f6e5-a30514134152/198704738203_Cover.jpg/600x600bb.jpg"],
@@ -38575,7 +38575,12 @@
 "87270":[1700646847,1658653347,"丹阳子","Ofo凌四","https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/42/8e/c4/428ec43e-2d27-c8d1-7817-178e9230bb15/4894944218166.jpg/600x600bb.jpg"],
 "87271":0,
 "87277":[6815537162,1208888794,"Nightfall (feat. Maika Loubté)","KOHTA YAMAMOTO","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/a8/cb/91a8cbfe-7390-3867-b87b-6f4892f2b57d/28940.jpg/600x600bb.jpg"],
-"87285":[6833426625,1097659633,"風の中は走るっきゃないっ!","三月のパンタシア","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/b9/fa/e0b9fac8-7f41-56e0-34db-1f560bb41567/4547366866797.jpg/600x600bb.jpg"]
+"87285":[6833426625,1097659633,"風の中は走るっきゃないっ!","三月のパンタシア","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/b9/fa/e0b9fac8-7f41-56e0-34db-1f560bb41567/4547366866797.jpg/600x600bb.jpg"],
+"87288":[6817051437,76836153,"ゆずれない願い","田村直美","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/eb/4d/3beb4d42-6f9e-af50-6657-63ad86d15855/26UM1IM17065.rgb.jpg/600x600bb.jpg"],
+"87289":[6818117230,1613084985,"星灯","Kawaguchi Yurina","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/8b/35/238b35c4-ec8c-e43e-9916-d6d6c130f3be/26UMGIM92332.rgb.jpg/600x600bb.jpg"],
+"87290":0,
+"87291":[6819144158,1574639083,"乙女の剣","十明","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/57/cf/1c57cfbf-6a59-3697-9bb9-bcb56dfc9107/26UM1IM20567.rgb.jpg/600x600bb.jpg"],
+"87292":0
 },"inserts":{
 "1":[-20270,-20271,-20272,-20273,-20274,-20275,-20276,-20277,-20278,-20279,-20280,-20281,-20282,-34110,-43001,-43002,-46884],
 "5":[-997,-998,-999,-1000,-22304,-44721],
@@ -50179,7 +50184,7 @@
 "59192":[83058,83059],
 "59193":[86592,86593,86594,86595,86596],
 "59199":[81884,81885],
-"59204":[86788,86789,86790],
+"59204":[86788,86789,86790,87288,87289,87290,87291,87292],
 "59205":[83102,83103,83104],
 "59207":[83091,83092,83093,83094,83095],
 "59217":[85951],
