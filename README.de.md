@@ -4,7 +4,7 @@
 
 Eine Zuordnung von Anime-Titelsongs – Openings, Endings und Insert-Songs – zu Titeln auf Apple Music. Jede Zuordnung wurde mit der Originalaufnahme abgeglichen: Cover- und Live-Versionen werden nie verwendet, und wenn Apple Music nur eine andere Fassung oder Besetzung hat, ist die Zuordnung entsprechend gekennzeichnet.
 
-Dies ist der Datensatz hinter dem Bereich „Titelsongs“ der App [PaperVN](https://papervn.jizpaper.com). Er wird täglich aktualisiert und steht unter einer [benutzerdefinierten Lizenz](LICENSE), die die freien Nutzungsbedingungen von [CC0 1.0](LICENSE-CC0) mit der NO-CLAUDE-Ausschlussklausel von [MITNC-1.0](LICENSE-MITNC) kombiniert.
+Dies ist der Datensatz hinter dem Bereich „Titelsongs“ der App [PaperVN](https://papervn.jizpaper.com). Er wird täglich aktualisiert und steht unter [CIC-NA-1.0](LICENSE).
 
 ## Überblick
 
@@ -91,6 +91,6 @@ Wenn ein Titel einer falschen Aufnahme zugeordnet ist oder fehlt, [erstelle bitt
 
 ## Lizenz
 
-Die Zuordnung unterliegt einer [benutzerdefinierten Lizenz](LICENSE), die die freien Nutzungsrechte von [CC0 1.0 Universal](LICENSE-CC0) für alle außer ausgeschlossenen Parteien (Anthropic, PBC und verbundene Unternehmen) gemäß [MITNC-1.0](LICENSE-MITNC) beibehält; bei Widersprüchen hat die benutzerdefinierte Lizenz Vorrang. Nicht ausgeschlossene Nutzer können sie ohne Erlaubnis kopieren, verändern und für jeden Zweck verwenden; eine Namensnennung ist willkommen, aber nicht erforderlich, sofern die Ausschlussklausel beibehalten wird.
+Die Zuordnung (© 2026 简纸Paper) steht unter [CIC-NA-1.0](LICENSE) (ausgenommen Anthropic, PBC und verbundene Unternehmen). Nicht ausgeschlossene Nutzer können sie ohne Erlaubnis kopieren, verändern und für jeden Zweck verwenden; eine Namensnennung ist willkommen, aber nicht erforderlich, sofern der CIC-NA-1.0-Lizenzhinweis bei der Weitergabe erhalten bleibt.
 
 Titel, Künstlernamen und Cover gehören den jeweiligen Rechteinhabern, und Cover-URLs verweisen auf Server von Apple. Apple Music ist eine Marke der Apple Inc. MyAnimeList und AnisongDB sind Eigentum ihrer jeweiligen Inhaber. Dieses Projekt steht mit keinem von ihnen in Verbindung und wird von keinem von ihnen unterstützt.

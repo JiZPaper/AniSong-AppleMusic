@@ -4,7 +4,7 @@
 
 動畫主題曲（片頭曲、片尾曲和插曲）與Apple Music歌曲的對照表。每一首都按原版錄音核對過：不使用翻唱和現場版；Apple Music只有其他剪輯或其他演唱版本時，會標明是近似版本。
 
-這是[PaperVN](https://papervn.jizpaper.com) App「主題曲」區塊所用的資料，每天更新，採用結合[CC0 1.0](LICENSE-CC0)自由內容條款與[MITNC-1.0](LICENSE-MITNC)排除Anthropic條款的[自訂授權條款](LICENSE)。
+這是[PaperVN](https://papervn.jizpaper.com) App「主題曲」區塊所用的資料，每天更新，採用[CIC-NA-1.0](LICENSE)授權條款。
 
 ## 概覽
 
@@ -91,6 +91,6 @@ Apple Music上沒有原版錄音時，可能會用相近的版本代替並加上
 
 ## 授權
 
-此對照表受[自訂授權條款](LICENSE)約束：在保留原[CC0 1.0通用](LICENSE-CC0)自由內容權限的基礎上，附加了[MITNC-1.0](LICENSE-MITNC)排除條款（排除Anthropic, PBC及其關聯方），衝突部分以自訂條款為準。未被排除的使用者可以拷貝、修改並用於任何目的，無需取得許可；歡迎註明出處（非必要），但須保留排除條款。
+此對照表（© 2026 简纸Paper）採用[CIC-NA-1.0](LICENSE)授權條款（不向Anthropic, PBC及其關聯方授權）。未被排除的使用者可以拷貝、修改並用於任何目的，無需取得許可；歡迎註明出處（非必要），但分享時須保留CIC-NA-1.0授權聲明。
 
 歌名、藝人名稱和封面歸各自的權利人所有，封面網址指向Apple的伺服器。Apple Music是Apple Inc.的商標。MyAnimeList和AnisongDB歸各自的擁有者所有。此專案與上述各方均無關聯，也未獲得其認可。

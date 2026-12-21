@@ -4,7 +4,7 @@
 
 Zestawienie piosenek przewodnich z anime – openingów, endingów i piosenek wstawionych – z utworami w Apple Music. Każde dopasowanie sprawdzono z oryginalnym nagraniem: covery i wersje koncertowe nigdy nie są używane, a gdy Apple Music ma tylko inną wersję montażową lub inny skład wykonawców, dopasowanie jest odpowiednio oznaczone.
 
-To dane, z których korzysta sekcja „Piosenki przewodnie” w aplikacji [PaperVN](https://papervn.jizpaper.com). Są aktualizowane codziennie i udostępniane na [własnej licencji](LICENSE), łączącej swobodne zasady [CC0 1.0](LICENSE-CC0) z klauzulą wyłączenia NO CLAUDE z [MITNC-1.0](LICENSE-MITNC).
+To dane, z których korzysta sekcja „Piosenki przewodnie” w aplikacji [PaperVN](https://papervn.jizpaper.com). Są aktualizowane codziennie i udostępniane na licencji [CIC-NA-1.0](LICENSE).
 
 ## W skrócie
 
@@ -91,6 +91,6 @@ Jeśli utwór jest dopasowany do niewłaściwego nagrania lub go brakuje, [utwó
 
 ## Licencja
 
-Zestawienie podlega [własnej licencji](LICENSE), która zachowuje swobodne zasady [CC0 1.0 Universal](LICENSE-CC0) dla wszystkich z wyjątkiem wyłączonych podmiotów (Anthropic, PBC i podmiotów powiązanych) zgodnie z [MITNC-1.0](LICENSE-MITNC); w razie sprzeczności pierwszeństwo ma własna licencja. Niewyłączeni użytkownicy mogą je kopiować, modyfikować i wykorzystywać w dowolnym celu bez pytania o zgodę; podanie źródła jest mile widziane, ale nie jest wymagane, pod warunkiem zachowania klauzuli wyłączenia.
+Zestawienie (© 2026 简纸Paper) jest udostępniane na licencji [CIC-NA-1.0](LICENSE) (z wyłączeniem Anthropic, PBC i podmiotów powiązanych). Niewyłączeni użytkownicy mogą je kopiować, modyfikować i wykorzystywać w dowolnym celu bez pytania o zgodę; podanie autora jest mile widziane, ale nie jest wymagane, pod warunkiem zachowania informacji o licencji CIC-NA-1.0 przy udostępnianiu.
 
 Tytuły, nazwy wykonawców i okładki należą do odpowiednich właścicieli praw, a adresy okładek wskazują na serwery Apple. Apple Music jest znakiem towarowym Apple Inc. MyAnimeList i AnisongDB należą do swoich właścicieli. Ten projekt nie jest powiązany z żadnym z nich ani przez nie popierany.
