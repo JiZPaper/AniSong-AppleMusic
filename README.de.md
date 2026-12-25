@@ -9,12 +9,12 @@ Dies ist der Datensatz hinter dem Bereich „Titelsongs“ der App [PaperVN](htt
 ## Überblick
 
 <!-- stats -->
-Stand Version `20261225-baa2c2156187`:
+Stand Version `20261226-164b35312845`:
 
 | | |
 |---|---|
-| Titel | 38.593 |
-| Auf Apple Music gefunden | 27.233 |
+| Titel | 38.598 |
+| Auf Apple Music gefunden | 27.238 |
 | Nachweislich nicht auf Apple Music | 11.360 |
 | Anime | 9.981 |
 <!-- /stats -->

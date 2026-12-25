@@ -1,4 +1,4 @@
-{"version":"20261225-baa2c2156187","format":1,"songs":{
+{"version":"20261226-164b35312845","format":1,"songs":{
 "-50355":[6776191970,1518762680,"Go Girls","ORKAS","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/c5/ac/95c5ac5b-5653-934d-4fe2-76ab500eb799/a73f561b-f5cb-4f69-b04f-bc00013dbd94.jpg/600x600bb.jpg"],
 "-50346":[6819292410,334391255,"I'm in you","影山ヒロノブ","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/84/7f/0d847fcb-1733-21b9-0682-b114698a3956/4562409330738.png/600x600bb.jpg"],
 "-50345":[1840861007,1326700688,"Noisllietar","yuiko","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/07/50/f0075096-c711-04e6-f6e5-a30514134152/198704738203_Cover.jpg/600x600bb.jpg"],
@@ -38591,7 +38591,12 @@
 "87306":[6817182238,1800415034,"ロールプレイングライフ","Luov","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/cb/25/6acb2564-80da-9a0e-b2ad-8e738a9bdc4c/885288688818.jpg/600x600bb.jpg"],
 "87307":0,
 "87308":[6813042539,150974880,"花蔭","Superfly","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/4e/84/334e843a-40ec-23f8-4d39-64c62b91add5/26UM1IM14966.rgb.jpg/600x600bb.jpg"],
-"87309":[6841002642,1081410768,"エスコート","THE BEAT GARDEN","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/18/8a/70188ac5-b7e7-e32e-9709-63f8d6ff1e0f/26UM1IM45417.rgb.jpg/600x600bb.jpg"]
+"87309":[6841002642,1081410768,"エスコート","THE BEAT GARDEN","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/18/8a/70188ac5-b7e7-e32e-9709-63f8d6ff1e0f/26UM1IM45417.rgb.jpg/600x600bb.jpg"],
+"87310":[6793804554,308131412,"Awake","SPYAIR","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/66/1e/35661e0a-7f64-4c58-cc83-92cb1f1d0fee/4547366841404.jpg/600x600bb.jpg"],
+"87311":[6817218111,1554815946,"Rewrite the Answer","常闇トワ","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/b3/72/8eb372d2-1439-4f0e-8136-b7c25dcef50b/4580883421476_art.png/600x600bb.jpg"],
+"87312":[6782786764,1401871894,"Lv.1 職業:人間","ReoNa","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/6b/31/746b319a-4ca9-9b95-70b3-8aa33d28dd12/4547366833836.jpg/600x600bb.jpg"],
+"87313":[6811918500,1725916783,"コンテンポラリーダンス","PompadollS","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/5f/61/875f6115-ff84-729c-4cfd-bbeb820a78cc/4547366851755.jpg/600x600bb.jpg"],
+"87314":[6812356812,1661294244,"Diamond Dust (feat. AYAME)","Sizuk","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/9f/f7/499ff7bf-c9f1-9825-7d7c-6e310954bf2c/28782.jpg/600x600bb.jpg"]
 },"inserts":{
 "1":[-20270,-20271,-20272,-20273,-20274,-20275,-20276,-20277,-20278,-20279,-20280,-20281,-20282,-34110,-43001,-43002,-46884],
 "5":[-997,-998,-999,-1000,-22304,-44721],
@@ -50261,7 +50266,7 @@
 "59711":[85204,85205,85217,85218,85219,85220],
 "59730":[80366,82645,82646,82647],
 "59732":[84008],
-"59741":[86694,86695,86696,86697],
+"59741":[86694,86695,86696,86697,87310,87311,87312,87313],
 "59744":[79901,80629],
 "59745":[82650,82651,82652],
 "59770":[79973],
@@ -50785,7 +50790,7 @@
 "64180":[86693,86703],
 "64210":[86134],
 "64217":[86432],
-"64254":[86235,86236],
+"64254":[86235,86236,87314],
 "64266":[86796],
 "64298":[86672],
 "64326":[86472,86726],
