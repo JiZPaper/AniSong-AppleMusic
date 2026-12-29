@@ -1,4 +1,4 @@
-{"version":"20261229-bd173d38a50a","format":1,"songs":{
+{"version":"20261230-c53f9a15598c","format":1,"songs":{
 "-50355":[6776191970,1518762680,"Go Girls","ORKAS","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/c5/ac/95c5ac5b-5653-934d-4fe2-76ab500eb799/a73f561b-f5cb-4f69-b04f-bc00013dbd94.jpg/600x600bb.jpg"],
 "-50346":[6819292410,334391255,"I'm in you","影山ヒロノブ","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/84/7f/0d847fcb-1733-21b9-0682-b114698a3956/4562409330738.png/600x600bb.jpg"],
 "-50345":[1840861007,1326700688,"Noisllietar","yuiko","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/07/50/f0075096-c711-04e6-f6e5-a30514134152/198704738203_Cover.jpg/600x600bb.jpg"],
@@ -38607,7 +38607,13 @@
 "87337":[6815570499,1326067929,"ぴ","ナナヲアカリ","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/43/38/da4338f2-0768-d2a6-8bdf-ad509a3ff30c/4547366850659.jpg/600x600bb.jpg"],
 "87338":[6816051079,1762929697,"未来の足跡","310","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/6d/da/e76dda2a-29e3-0fe0-080b-0be0f2e602c4/4571614182865.jpg/600x600bb.jpg"],
 "87339":[6812974306,1763961190,"Fall in Dream","Suupeas","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/95/68/8795681e-74c2-b4ed-ae92-295e12456b03/4573623343541.jpg/600x600bb.jpg"],
-"87340":[6816051079,1762929697,"未来の足跡","310","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/6d/da/e76dda2a-29e3-0fe0-080b-0be0f2e602c4/4571614182865.jpg/600x600bb.jpg"]
+"87340":[6816051079,1762929697,"未来の足跡","310","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/6d/da/e76dda2a-29e3-0fe0-080b-0be0f2e602c4/4571614182865.jpg/600x600bb.jpg"],
+"87341":[6844637083,1535893459,"リスポーン!!","角巻わため","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/10/75/61107557-3292-b292-c9b0-9a62ba5e1e6d/4988021823661.png/600x600bb.jpg"],
+"87342":[6818435141,6816815405,"Deux Livres (TV size)","ニア・リストン(CAST.井上ほの花) & シャロ・ホワイト(CAST.内田真礼)","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/cd/85/5ecd852e-57d4-aea4-f6a0-6276ec4bcf05/4988021082211.png/600x600bb.jpg","short"],
+"87343":0,
+"87344":[6813373404,1535893459,"リスポーン!!","角巻わため","https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/ed/a2/1ceda2b6-4f34-95bf-021c-b64ce9e177f4/4988021079860.png/600x600bb.jpg"],
+"87345":[6816815404,6816815343,"ときめきアン・ドゥ・トロワ♪","魔法映像ひろめ隊","https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/4c/95/e24c9513-3db4-8d74-ebf6-fc5a38a23ebd/4988021079921.png/600x600bb.jpg"],
+"87346":0
 },"inserts":{
 "1":[-20270,-20271,-20272,-20273,-20274,-20275,-20276,-20277,-20278,-20279,-20280,-20281,-20282,-34110,-43001,-43002,-46884],
 "5":[-997,-998,-999,-1000,-22304,-44721],
@@ -50745,7 +50751,7 @@
 "63375":[84767,85075],
 "63376":[84860,84861],
 "63381":[86261],
-"63382":[86809,86810,86811,86812,86826,86827],
+"63382":[86809,86810,86811,86812,86826,86827,87341,87342,87343,87344,87345,87346],
 "63396":[85724],
 "63403":[85500,85501],
 "63409":[86523,86524],
